@@ -1,0 +1,38 @@
+[
+    {
+        "ID": 1,
+        "Problema": "Teams",
+        "Assegnato": "Assistenza",
+        "Stato problema": "Normale"
+    },
+    {
+        "ID": 2,
+        "Problema": "Outlook",
+        "Assegnato": "Milana",
+        "Stato problema": "Closed"
+    },
+    {
+        "ID": 3,
+        "Problema": "Word",
+        "Assegnato": "Oleg",
+        "Stato problema": "Closed"
+    },
+    {
+        "ID": 4,
+        "Problema": "test",
+        "Assegnato": "alibaba",
+        "Stato problema": "Closed"
+    },
+    {
+        "ID": 5,
+        "Problema": "Monitor non funziona",
+        "Assegnato": "Alibaba",
+        "Stato problema": "Normale"
+    },
+    {
+        "ID": 6,
+        "Problema": "PC rotto",
+        "Assegnato": "bebra",
+        "Stato problema": "critico"
+    }
+]
